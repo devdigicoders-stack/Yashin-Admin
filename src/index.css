@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --clevaro-bg: #f7f8f5;
+  --clevaro-dark: #163b35;
+  --clevaro-darker: #0d2723;
+  --clevaro-dark-text: #17201d;
+  --clevaro-lime: #d8f36a;
+  --clevaro-lime-hover: #c8e658;
+  --clevaro-sage: #ddede7;
+  --clevaro-muted: #5e6b66;
+  --clevaro-white: #ffffff;
+  --clevaro-border: rgba(22, 59, 53, 0.08);
+}
+
+body {
+  background-color: var(--clevaro-bg);
+  color: var(--clevaro-dark-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  margin: 0;
+  padding: 0;
+}
