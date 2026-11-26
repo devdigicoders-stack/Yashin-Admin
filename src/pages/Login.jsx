@@ -146,16 +146,6 @@ export default function Login() {
 
         </form>
 
-        {/* Demo Credentials Hint */}
-        <div className="mt-8 pt-6 border-t border-slate-100 text-center">
-          <p className="text-[11px] text-[#5e6b66]">
-            Default Master Login: <strong className="text-[#163b35]">admin</strong> / <strong className="text-[#163b35]">admin123</strong>
-          </p>
-          <p className="text-[10px] text-slate-400 mt-1">
-            Custom admins can be generated using <code>node backend/create-admin.js</code>
-          </p>
-        </div>
-
       </div>
 
     </div>
