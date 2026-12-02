@@ -58,14 +58,18 @@ export default function Login() {
       {/* Clevaro Login Card */}
       <div className="w-full max-w-md bg-white rounded-3xl p-8 sm:p-10 border border-[#163b35]/10 shadow-xl">
         
-        {/* Brand Icon */}
+        {/* Brand Logo */}
         <div className="text-center mb-8">
-          <div className="w-14 h-14 rounded-2xl bg-[#163b35] text-[#d8f36a] flex items-center justify-center font-black text-2xl mx-auto mb-4 shadow-sm">
-            ✦
+          <div className="mb-4 flex justify-center">
+            <img
+              src="/yashin-logo.jpg"
+              alt="Yashin Facilities Management"
+              className="h-16 sm:h-20 w-auto object-contain"
+            />
           </div>
-          <h1 className="text-2xl font-black text-[#163b35] tracking-tight uppercase">
-            Yashin Admin Portal
-          </h1>
+          <span className="inline-block px-3.5 py-1 rounded-full bg-[#ddede7] text-[#163b35] text-[11px] font-bold uppercase tracking-wider mb-1.5">
+            Admin & Operations Portal
+          </span>
           <p className="text-xs text-[#5e6b66] mt-1 font-medium">
             Facilities Management & Services W.L.L. • Doha, Qatar
           </p>

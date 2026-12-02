@@ -52,17 +52,18 @@ export default function Layout({ children }) {
       <aside className="w-full md:w-64 md:h-screen bg-[#163b35] text-[#f7f8f5] flex flex-col justify-between p-6 shrink-0 border-r border-[#ddede7]/10 z-30 select-none">
         
         <div>
-          {/* Brand */}
-          <div className="flex items-center gap-3 mb-8 pb-6 border-b border-[#ddede7]/10">
-            <div className="w-10 h-10 rounded-xl bg-[#d8f36a] text-[#163b35] flex items-center justify-center font-black text-lg shadow-sm">
-              ✦
+          {/* Brand Logo */}
+          <div className="mb-6 pb-5 border-b border-[#ddede7]/10">
+            <div className="bg-white px-4 py-3 rounded-2xl shadow-md flex items-center justify-center mb-2.5">
+              <img
+                src="/yashin-logo.jpg"
+                alt="Yashin Facilities Management"
+                className="h-12 w-auto object-contain"
+              />
             </div>
-            <div>
-              <h2 className="text-base font-black tracking-tight text-white uppercase leading-none">
-                Yashin Admin
-              </h2>
-              <span className="text-[10px] text-[#ddede7]/70 font-semibold tracking-wider uppercase">
-                Facility Portal
+            <div className="text-center">
+              <span className="text-[10px] text-[#d8f36a] font-bold tracking-widest uppercase">
+                Admin & Facility Portal
               </span>
             </div>
           </div>
