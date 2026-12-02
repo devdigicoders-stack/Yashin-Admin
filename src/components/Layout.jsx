@@ -56,9 +56,9 @@ export default function Layout({ children }) {
           <div className="mb-6 pb-5 border-b border-[#ddede7]/10">
             <div className="flex items-center justify-center mb-2.5">
               <img
-                src="/yashin-logo.jpg"
+                src="/yashin-logo.png"
                 alt="Yashin Facilities Management"
-                className="h-12 w-auto object-contain bg-white px-3 py-1.5"
+                className="h-12 w-auto object-contain"
               />
             </div>
             <div className="text-center">
