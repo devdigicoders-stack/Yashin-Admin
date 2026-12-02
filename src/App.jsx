@@ -62,7 +62,7 @@ function CredentialsPage() {
             <p><strong>Established:</strong> 2014</p>
             <p><strong>P.O. Box:</strong> 6288, Doha – State of Qatar</p>
             <p><strong>Hotlines:</strong> +974 7771 5332 / +974 7776 2177</p>
-            <p><strong>Email:</strong> somuns713@gmail.com</p>
+            <p><strong>Email:</strong> info@yashinfacilities.com </p>
           </div>
         </div>
 
@@ -88,7 +88,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <Routes>
-        
+
         {/* Public Route: Logged-in user yaha nahi aa sakta (direct dashboard bhej dega) */}
         <Route element={<PublicRoute />}>
           <Route path="/login" element={<Login />} />
