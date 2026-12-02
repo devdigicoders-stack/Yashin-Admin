@@ -21,21 +21,21 @@ function ServicesConfig() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl sm:text-3xl font-black text-[#163b35] tracking-tight">Trade Divisions & Contracts</h1>
-        <p className="text-xs sm:text-sm text-[#5e6b66] mt-1">Operational divisions from Yashin Facilities Management brochure.</p>
+        <h1 className="text-2xl sm:text-3xl font-black text-[#390066] tracking-tight">Trade Divisions & Contracts</h1>
+        <p className="text-xs sm:text-sm text-[#645b70] mt-1">Operational divisions from Yashin Facilities Management brochure.</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {divisions.map((d, i) => (
-          <div key={i} className="p-6 rounded-3xl bg-white border border-[#163b35]/10 shadow-xs flex flex-col justify-between">
+          <div key={i} className="p-6 rounded-3xl bg-white border border-[#390066]/10 shadow-xs flex flex-col justify-between">
             <div>
-              <span className="px-3 py-1 rounded-full bg-[#ddede7] text-[#163b35] text-xs font-bold">{d.code}</span>
-              <h3 className="text-lg font-bold text-[#163b35] mt-4 mb-2">{d.name}</h3>
-              <p className="text-xs text-[#5e6b66]">{d.count}</p>
+              <span className="px-3 py-1 rounded-full bg-[#f3e8ff] text-[#390066] text-xs font-bold">{d.code}</span>
+              <h3 className="text-lg font-bold text-[#390066] mt-4 mb-2">{d.name}</h3>
+              <p className="text-xs text-[#645b70]">{d.count}</p>
             </div>
-            <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#163b35]">
+            <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-[#390066]">
               <span>Active in Qatar</span>
-              <span className="w-2 h-2 rounded-full bg-[#163b35]" />
+              <span className="w-2 h-2 rounded-full bg-[#390066]" />
             </div>
           </div>
         ))}
@@ -48,14 +48,14 @@ function CredentialsPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl sm:text-3xl font-black text-[#163b35] tracking-tight">Commercial Credentials</h1>
-        <p className="text-xs sm:text-sm text-[#5e6b66] mt-1">Official Qatar entity registration details.</p>
+        <h1 className="text-2xl sm:text-3xl font-black text-[#390066] tracking-tight">Commercial Credentials</h1>
+        <p className="text-xs sm:text-sm text-[#645b70] mt-1">Official Qatar entity registration details.</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl">
-        <div className="p-8 rounded-3xl bg-white border border-[#163b35]/10 shadow-xs space-y-4">
-          <h3 className="text-lg font-bold text-[#163b35]">Company Details</h3>
-          <div className="text-xs space-y-2 text-[#5e6b66]">
+        <div className="p-8 rounded-3xl bg-white border border-[#390066]/10 shadow-xs space-y-4">
+          <h3 className="text-lg font-bold text-[#390066]">Company Details</h3>
+          <div className="text-xs space-y-2 text-[#645b70]">
             <p><strong>Name:</strong> Yashin Facilities Management and Services W.L.L.</p>
             <p><strong>Arabic:</strong> یاش فسيليتي مانيجمانت اند سيرفيسس ذ.م.م</p>
             <p><strong>C.R. Number:</strong> 191809</p>
@@ -66,16 +66,16 @@ function CredentialsPage() {
           </div>
         </div>
 
-        <div className="p-8 rounded-3xl bg-white border border-[#163b35]/10 shadow-xs space-y-4">
-          <h3 className="text-lg font-bold text-[#163b35]">Leadership Roster</h3>
-          <div className="text-xs space-y-3 text-[#5e6b66]">
-            <div className="p-3 rounded-2xl bg-[#f7f8f5]">
-              <p className="font-bold text-[#163b35]">MD. SOMUN ABDUL</p>
-              <p className="text-[11px] text-[#5e6b66]">Managing Director</p>
+        <div className="p-8 rounded-3xl bg-white border border-[#390066]/10 shadow-xs space-y-4">
+          <h3 className="text-lg font-bold text-[#390066]">Leadership Roster</h3>
+          <div className="text-xs space-y-3 text-[#645b70]">
+            <div className="p-3 rounded-2xl bg-[#faf8fc]">
+              <p className="font-bold text-[#390066]">MD. SOMUN ABDUL</p>
+              <p className="text-[11px] text-[#645b70]">Managing Director</p>
             </div>
-            <div className="p-3 rounded-2xl bg-[#f7f8f5]">
-              <p className="font-bold text-[#163b35]">OMAR FARUK</p>
-              <p className="text-[11px] text-[#5e6b66]">Operations Supervisor</p>
+            <div className="p-3 rounded-2xl bg-[#faf8fc]">
+              <p className="font-bold text-[#390066]">OMAR FARUK</p>
+              <p className="text-[11px] text-[#645b70]">Operations Supervisor</p>
             </div>
           </div>
         </div>

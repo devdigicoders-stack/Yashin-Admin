@@ -53,10 +53,10 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen bg-[#f7f8f5] flex items-center justify-center p-4">
+    <div className="min-h-screen bg-[#faf8fc] flex items-center justify-center p-4">
       
       {/* Clevaro Login Card */}
-      <div className="w-full max-w-md bg-white rounded-3xl p-8 sm:p-10 border border-[#163b35]/10 shadow-xl">
+      <div className="w-full max-w-md bg-white rounded-3xl p-8 sm:p-10 border border-[#390066]/10 shadow-xl">
         
         {/* Brand Logo */}
         <div className="text-center mb-8">
@@ -67,10 +67,10 @@ export default function Login() {
               className="h-16 sm:h-20 w-auto object-contain"
             />
           </div>
-          <span className="inline-block px-3.5 py-1 rounded-full bg-[#ddede7] text-[#163b35] text-[11px] font-bold uppercase tracking-wider mb-1.5">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-[#f3e8ff] text-[#390066] text-[11px] font-bold uppercase tracking-wider mb-1.5">
             Admin & Operations Portal
           </span>
-          <p className="text-xs text-[#5e6b66] mt-1 font-medium">
+          <p className="text-xs text-[#645b70] mt-1 font-medium">
             Facilities Management & Services W.L.L. • Doha, Qatar
           </p>
         </div>
@@ -86,7 +86,7 @@ export default function Login() {
           
           {/* Username Input */}
           <div>
-            <label className="block text-xs font-bold text-[#163b35] mb-1.5 uppercase tracking-wider">
+            <label className="block text-xs font-bold text-[#390066] mb-1.5 uppercase tracking-wider">
               Username or Email
             </label>
             <div className="relative">
@@ -99,10 +99,10 @@ export default function Login() {
                   if (errors.username) setErrors({ ...errors, username: null });
                 }}
                 placeholder="Enter admin username"
-                className={`w-full pl-11 pr-4 py-3 rounded-full bg-[#f7f8f5] border outline-none text-xs sm:text-sm text-[#17201d] transition-all ${
+                className={`w-full pl-11 pr-4 py-3 rounded-full bg-[#faf8fc] border outline-none text-xs sm:text-sm text-[#1d122b] transition-all ${
                   errors.username
                     ? "border-red-400 focus:border-red-500 bg-red-50/30"
-                    : "border-slate-200 focus:border-[#163b35]"
+                    : "border-slate-200 focus:border-[#390066]"
                 }`}
               />
             </div>
@@ -113,7 +113,7 @@ export default function Login() {
 
           {/* Password Input */}
           <div>
-            <label className="block text-xs font-bold text-[#163b35] mb-1.5 uppercase tracking-wider">
+            <label className="block text-xs font-bold text-[#390066] mb-1.5 uppercase tracking-wider">
               Password
             </label>
             <div className="relative">
@@ -126,10 +126,10 @@ export default function Login() {
                   if (errors.password) setErrors({ ...errors, password: null });
                 }}
                 placeholder="••••••••"
-                className={`w-full pl-11 pr-4 py-3 rounded-full bg-[#f7f8f5] border outline-none text-xs sm:text-sm text-[#17201d] transition-all ${
+                className={`w-full pl-11 pr-4 py-3 rounded-full bg-[#faf8fc] border outline-none text-xs sm:text-sm text-[#1d122b] transition-all ${
                   errors.password
                     ? "border-red-400 focus:border-red-500 bg-red-50/30"
-                    : "border-slate-200 focus:border-[#163b35]"
+                    : "border-slate-200 focus:border-[#390066]"
                 }`}
               />
             </div>
@@ -142,7 +142,7 @@ export default function Login() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-3.5 rounded-full bg-[#163b35] hover:bg-[#0d2723] text-[#d8f36a] font-bold text-xs sm:text-sm tracking-tight transition-all shadow-sm flex items-center justify-center gap-2 hover:scale-[1.01] cursor-pointer mt-6"
+            className="w-full py-3.5 rounded-full bg-[#390066] hover:bg-[#260045] text-[#ff6b00] font-bold text-xs sm:text-sm tracking-tight transition-all shadow-sm flex items-center justify-center gap-2 hover:scale-[1.01] cursor-pointer mt-6"
           >
             <span>{loading ? "Authenticating..." : "Sign In to Admin Portal"}</span>
             <FiArrowRight className="w-4 h-4" />

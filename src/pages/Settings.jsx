@@ -56,7 +56,7 @@ export default function Settings() {
         title: "Password Changed!",
         text: res.data.message || "Your admin password has been updated securely.",
         icon: "success",
-        confirmButtonColor: "#163b35"
+        confirmButtonColor: "#390066"
       });
 
       toast.success("Password updated successfully!");
@@ -77,10 +77,10 @@ export default function Settings() {
     <div className="space-y-8 max-w-4xl">
       
       <div>
-        <h1 className="text-2xl sm:text-3xl font-black text-[#163b35] tracking-tight">
+        <h1 className="text-2xl sm:text-3xl font-black text-[#390066] tracking-tight">
           Account & Security Settings
         </h1>
-        <p className="text-xs sm:text-sm text-[#5e6b66] mt-1">
+        <p className="text-xs sm:text-sm text-[#645b70] mt-1">
           Manage admin profile credentials and update your account password.
         </p>
       </div>
@@ -88,15 +88,15 @@ export default function Settings() {
       <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
         
         {/* Left: Change Password Form */}
-        <div className="md:col-span-7 bg-white p-8 rounded-3xl border border-[#163b35]/10 shadow-xs">
+        <div className="md:col-span-7 bg-white p-8 rounded-3xl border border-[#390066]/10 shadow-xs">
           
           <div className="flex items-center gap-3 mb-6 pb-4 border-b border-slate-100">
-            <div className="w-10 h-10 rounded-xl bg-[#ddede7] text-[#163b35] flex items-center justify-center font-bold">
+            <div className="w-10 h-10 rounded-xl bg-[#f3e8ff] text-[#390066] flex items-center justify-center font-bold">
               <FiKey className="w-5 h-5" />
             </div>
             <div>
-              <h2 className="text-base font-bold text-[#163b35]">Change Admin Password</h2>
-              <p className="text-xs text-[#5e6b66]">Ensure your new password has at least 6 characters.</p>
+              <h2 className="text-base font-bold text-[#390066]">Change Admin Password</h2>
+              <p className="text-xs text-[#645b70]">Ensure your new password has at least 6 characters.</p>
             </div>
           </div>
 
@@ -110,7 +110,7 @@ export default function Settings() {
             
             {/* Current Password */}
             <div>
-              <label className="block text-xs font-bold text-[#163b35] mb-1">
+              <label className="block text-xs font-bold text-[#390066] mb-1">
                 Current Password *
               </label>
               <div className="relative">
@@ -123,8 +123,8 @@ export default function Settings() {
                     if (errors.currentPassword) setErrors({ ...errors, currentPassword: null, form: null });
                   }}
                   placeholder="Enter current password"
-                  className={`w-full pl-11 pr-4 py-3 rounded-full bg-[#f7f8f5] border outline-none text-xs sm:text-sm text-[#17201d] transition-all ${
-                    errors.currentPassword ? "border-red-400 bg-red-50/20" : "border-slate-200 focus:border-[#163b35]"
+                  className={`w-full pl-11 pr-4 py-3 rounded-full bg-[#faf8fc] border outline-none text-xs sm:text-sm text-[#1d122b] transition-all ${
+                    errors.currentPassword ? "border-red-400 bg-red-50/20" : "border-slate-200 focus:border-[#390066]"
                   }`}
                 />
               </div>
@@ -135,7 +135,7 @@ export default function Settings() {
 
             {/* New Password */}
             <div>
-              <label className="block text-xs font-bold text-[#163b35] mb-1">
+              <label className="block text-xs font-bold text-[#390066] mb-1">
                 New Password *
               </label>
               <div className="relative">
@@ -148,8 +148,8 @@ export default function Settings() {
                     if (errors.newPassword) setErrors({ ...errors, newPassword: null, form: null });
                   }}
                   placeholder="Enter minimum 6 characters"
-                  className={`w-full pl-11 pr-4 py-3 rounded-full bg-[#f7f8f5] border outline-none text-xs sm:text-sm text-[#17201d] transition-all ${
-                    errors.newPassword ? "border-red-400 bg-red-50/20" : "border-slate-200 focus:border-[#163b35]"
+                  className={`w-full pl-11 pr-4 py-3 rounded-full bg-[#faf8fc] border outline-none text-xs sm:text-sm text-[#1d122b] transition-all ${
+                    errors.newPassword ? "border-red-400 bg-red-50/20" : "border-slate-200 focus:border-[#390066]"
                   }`}
                 />
               </div>
@@ -160,7 +160,7 @@ export default function Settings() {
 
             {/* Confirm Password */}
             <div>
-              <label className="block text-xs font-bold text-[#163b35] mb-1">
+              <label className="block text-xs font-bold text-[#390066] mb-1">
                 Confirm New Password *
               </label>
               <div className="relative">
@@ -173,8 +173,8 @@ export default function Settings() {
                     if (errors.confirmPassword) setErrors({ ...errors, confirmPassword: null, form: null });
                   }}
                   placeholder="Re-type new password"
-                  className={`w-full pl-11 pr-4 py-3 rounded-full bg-[#f7f8f5] border outline-none text-xs sm:text-sm text-[#17201d] transition-all ${
-                    errors.confirmPassword ? "border-red-400 bg-red-50/20" : "border-slate-200 focus:border-[#163b35]"
+                  className={`w-full pl-11 pr-4 py-3 rounded-full bg-[#faf8fc] border outline-none text-xs sm:text-sm text-[#1d122b] transition-all ${
+                    errors.confirmPassword ? "border-red-400 bg-red-50/20" : "border-slate-200 focus:border-[#390066]"
                   }`}
                 />
               </div>
@@ -186,7 +186,7 @@ export default function Settings() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3.5 rounded-full bg-[#163b35] hover:bg-[#0d2723] text-[#d8f36a] font-bold text-xs sm:text-sm transition-all shadow-xs flex items-center justify-center gap-2 hover:scale-[1.01] cursor-pointer mt-4"
+              className="w-full py-3.5 rounded-full bg-[#390066] hover:bg-[#260045] text-[#ff6b00] font-bold text-xs sm:text-sm transition-all shadow-xs flex items-center justify-center gap-2 hover:scale-[1.01] cursor-pointer mt-4"
             >
               <span>{loading ? "Updating Password..." : "Update Password"}</span>
               <FiCheck className="w-4 h-4" />
@@ -199,31 +199,31 @@ export default function Settings() {
         {/* Right: Profile Info Box */}
         <div className="md:col-span-5 space-y-6">
           
-          <div className="bg-white p-7 rounded-3xl border border-[#163b35]/10 shadow-xs">
-            <span className="text-xs font-bold text-[#5e6b66] uppercase tracking-wider">Active Admin</span>
+          <div className="bg-white p-7 rounded-3xl border border-[#390066]/10 shadow-xs">
+            <span className="text-xs font-bold text-[#645b70] uppercase tracking-wider">Active Admin</span>
             <div className="flex items-center gap-4 mt-3 mb-6">
-              <div className="w-14 h-14 rounded-2xl bg-[#163b35] text-[#d8f36a] flex items-center justify-center font-black text-xl">
+              <div className="w-14 h-14 rounded-2xl bg-[#390066] text-[#ff6b00] flex items-center justify-center font-black text-xl">
                 {user.username ? user.username.substring(0, 2).toUpperCase() : "AD"}
               </div>
               <div>
-                <h3 className="text-lg font-bold text-[#163b35]">{user.username}</h3>
-                <p className="text-xs text-[#5e6b66]">{user.email || "admin@yashin.qa"}</p>
+                <h3 className="text-lg font-bold text-[#390066]">{user.username}</h3>
+                <p className="text-xs text-[#645b70]">{user.email || "admin@yashin.qa"}</p>
               </div>
             </div>
 
-            <div className="space-y-2.5 text-xs text-[#5e6b66] pt-4 border-t border-slate-100">
-              <p><strong>Role:</strong> <span className="text-[#163b35] font-semibold">{user.role || "Super Admin"}</span></p>
+            <div className="space-y-2.5 text-xs text-[#645b70] pt-4 border-t border-slate-100">
+              <p><strong>Role:</strong> <span className="text-[#390066] font-semibold">{user.role || "Super Admin"}</span></p>
               <p><strong>System Auth:</strong> Bcrypt (10 rounds hash)</p>
               <p><strong>Session:</strong> JWT 24-Hour Expiry</p>
             </div>
           </div>
 
-          <div className="p-6 rounded-3xl bg-[#ddede7]/60 border border-[#163b35]/10 text-xs text-[#163b35] space-y-2">
+          <div className="p-6 rounded-3xl bg-[#f3e8ff]/60 border border-[#390066]/10 text-xs text-[#390066] space-y-2">
             <p className="font-bold flex items-center gap-1.5">
-              <FiShield className="w-4 h-4 text-[#163b35]" />
+              <FiShield className="w-4 h-4 text-[#390066]" />
               Security Note:
             </p>
-            <p className="text-[11px] text-[#5e6b66] leading-relaxed">
+            <p className="text-[11px] text-[#645b70] leading-relaxed">
               After updating your password, your current session stays active. When you log out, you must use your newly set password to sign in again.
             </p>
           </div>

@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --clevaro-bg: #f7f8f5;
-  --clevaro-dark: #163b35;
-  --clevaro-darker: #0d2723;
-  --clevaro-dark-text: #17201d;
-  --clevaro-lime: #d8f36a;
-  --clevaro-lime-hover: #c8e658;
-  --clevaro-sage: #ddede7;
-  --clevaro-muted: #5e6b66;
+  --clevaro-bg: #faf8fc;
+  --clevaro-dark: #390066;
+  --clevaro-darker: #260045;
+  --clevaro-dark-text: #1d122b;
+  --clevaro-lime: #ff6b00;
+  --clevaro-lime-hover: #ff5b00;
+  --clevaro-sage: #f3e8ff;
+  --clevaro-muted: #645b70;
   --clevaro-white: #ffffff;
   --clevaro-border: rgba(22, 59, 53, 0.08);
 }
